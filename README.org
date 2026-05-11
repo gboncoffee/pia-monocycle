@@ -1,0 +1,5 @@
+#+TITLE: Small PIÁ monocycle
+
+This is a monocycle implementing a small subset of the PIÁ instruction set.
+
+The PIÁ (Processador de Informação Avançado) is an instruction set architecture being develop at [[https://github.com/hipes-ufpr/pia-spec][HiPES]].
